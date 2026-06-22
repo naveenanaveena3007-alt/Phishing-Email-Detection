@@ -1,0 +1,11 @@
+text,label
+"Congratulations! You won $1000. Click here now",phishing
+"Verify your bank account immediately",phishing
+"Your account has been suspended. Login now",phishing
+"Claim your free prize today",phishing
+"Urgent action required. Update your password",phishing
+"Meeting scheduled tomorrow at 10 AM",safe
+"Please find the attached report",safe
+"Project submission deadline is Friday",safe
+"Happy Birthday! Have a great day",safe
+"Let's have lunch together tomorrow",safe
